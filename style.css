@@ -1,0 +1,26 @@
+header{
+    background-image: linear-gradient(rgba(158, 158, 186, 0.391),rgba(191, 191, 210, 0.848)), url(Images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+
+}
+
+
+#banner_image{
+    max-width: 400px;
+}
+
+#hello{
+    margin-left: 5px;
+}
+
+.banner_social{
+    margin-top: 25px;
+}
+
+.banner_social a{
+    color: black;
+    margin: 0 5px;
+}
