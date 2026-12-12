@@ -1,5 +1,5 @@
 header{
-    background-image: linear-gradient(rgba(158, 158, 186, 0.391),rgba(191, 191, 210, 0.848)), url(Images/banner.jpg);
+    background-image: linear-gradient(rgba(22, 22, 199, 0.279),rgba(6, 6, 56, 0.462)), url(Images/bn.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -7,9 +7,18 @@ header{
 
 }
 
+.white_text{
+    color: white;
+}
+
+.banner_left{
+    margin-top: 25px;
+}
 
 #banner_image{
+    width: 90%;
     max-width: 400px;
+    border:none
 }
 
 #hello{
