@@ -33,3 +33,25 @@ header{
     color: black;
     margin: 0 5px;
 }
+
+/* About ME Section Desing */
+
+#about_me{
+    background-image: linear-gradient(rgba(22, 22, 199, 0.279),rgba(20, 6, 56, 0.73)), url(Images/Section.jpg);
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    padding: 10vh 0;
+}
+
+.bg-transparent{
+    background-color: transparent;
+}
+
+.accordion{
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-bg: transparent;
+    --bs-accordion-color: #e2e8f0;
+    --bs-accordion-active-color: #00d4ff;
+    
+}
