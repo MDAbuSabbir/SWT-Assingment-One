@@ -5,7 +5,33 @@ header{
     background-repeat: no-repeat;
     color: white;
     padding: 2vh 0; 
+    position: relative;
 }
+#top_arrow_btn{
+    position: fixed;
+    top: 50%;
+    right: 0%;
+    background-color: black;
+    padding: 15px;
+    color: white;
+    z-index: 9999; 
+}
+
+
+.navbar-nav .nav-link.white_text {
+    color: #ffffff;
+    border: 1px solid transparent;
+    transition: color 0.6s ,outline-color 0.6s ease;
+    
+}
+.navbar-nav .nav-link.white_text:hover {
+    color: #ffffff !important;
+    outline: 1px solid #0dcaf0; 
+    
+    border-radius: 5px;
+    
+}
+
 
 .navbar-toggler-icon,.navbar-toggler{
     filter: brightness(0) invert(1);
@@ -51,7 +77,7 @@ header{
 /* About ME Section Desing */
 
 #about_me{
-    background-image: linear-gradient(rgba(22, 22, 199, 0.279),rgba(20, 6, 56, 0.73)), url(Images/Section.jpg);
+    background-image: linear-gradient(rgba(22, 22, 199, 0.665),rgba(28, 4, 88, 0.762)), url(Images/Section.jpg);
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
@@ -102,6 +128,7 @@ padding: 5vh 0;
 
 .contact_content_container{
     margin-top: 10px;
+    min-width: 0;
     
 }
 
@@ -112,4 +139,88 @@ padding: 5vh 0;
     background-color: rgba(39, 28, 202, 0.568);
     padding: 10px;
     border-radius: 20%;
+    
+}
+
+/* Form Section  */
+legend{
+    color: white;
+    font-weight: bold;
+}
+form{
+    padding: 5% 5%;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+form label{
+    color: white;
+    font-weight: bold ;
+}
+
+
+.form_input{
+    width: 90%;
+    padding: 12px 12px;
+    border-radius: 10px;
+    border: none;
+}
+
+#submit_form_button{
+    background-color: rgba(39, 28, 202, 0.568);
+}
+
+/* Footer Design */
+
+footer{
+    color: whitesmoke;
+    padding: 5vh 0;
+    background-image: linear-gradient(rgba(5, 5, 230, 0.83),rgba(2, 2, 224, 0.817));
+}
+
+footer h6{
+    font-size: 25px;
+}
+footer .footer_lists{
+    list-style-type:none;
+}
+.footer_nav_title{
+    padding-left: 30px;
+}
+
+.footer_lists{
+    background-color: transparent;
+}
+
+footer .list-group{
+    --bs-list-group-bg:transparent;
+    border: none !important;
+}
+.footer_lists a{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    
+}
+.get_contact{
+    margin: 0 !important;
+    padding: 0 !important;
+    margin-top: 30px;
+    min-width: 25%;
+    margin-left: 20px;
+}
+
+.get_contact a{
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.footer_link{
+    border:1px solid white;
+    
+    opacity: 60;
 }

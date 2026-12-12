@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>SWT First Assingment</title>
     <link rel="shortcut icon" href="Images/logo.png" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
@@ -15,11 +15,12 @@
 </head>
 
 <body>
+    <a id="top_arrow_btn" href="#nav_bar" class="btn">Menu <i class="fa-solid fa-arrow-up-wide-short"></i> </a>
     <!-- Header Section -->
-    <header>
+    <header class="position-relative">
         <!-- Nav Bar Section -->
         <div class="container ">
-            <nav class="navbar navbar-expand-md container-fluid ">
+            <nav id="nav_bar" class="navbar navbar-expand-md container-fluid ">
                 <div class="container-fluid">
                     <div class="">
                         <a class="navbar-brand fw-bolder white_text " href="#">
@@ -49,10 +50,10 @@
                                 <a class="nav-link white_text" href="#education_title">Education</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link white_text" href="#">Contact links</a>
+                                <a class="nav-link white_text" href="#Contact_section">Contact links</a>
                             </li>
                             <li class="nav-item text-bg-info px-3 rounded-3">
-                                <a class="nav-link" href="Resume/My Resume.pdf" download=""> <i
+                                <a class="resume_link nav-link" href="Resume/My Resume.pdf" download> <i
                                         class="fa-solid fa-download"></i> Resume</a>
                             </li>
 
@@ -143,7 +144,7 @@
                                         <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                             data-bs-target="#collapseOne" aria-expanded="true"
                                             aria-controls="collapseOne">
-                                            Intested in Software System
+                                            Interested in Software System
                                         </button>
                                     </h2>
                                     <div id="collapseOne" class="accordion-collapse collapse show"
@@ -420,7 +421,7 @@
             <div class="container">
                 <div class="container">
                     <div class="row">
-                        <div class="col-12 col-lg-7">
+                        <div class="col-12 col-lg-7 mb-5">
                             <h4 class="display-6 fw-bolder" style="color: white;">Want to Build Something for Your <span
                                     class="bold_blue">
                                     Startup?
@@ -436,12 +437,12 @@
                                 <a href="mailto:mdabusabbir356155@gmail.com"
                                     class="col-12 col-sm-6 d-flex contact_infos justify-content-start align-items-center"
                                     style=" color: white;">
-                                    <div class="contact_icon_container">
+                                    <div class="contact_icon_container flex-shrink-0">
                                         <i class="fa-regular fa-envelope"></i>
                                     </div>
-                                    <div class="contact_content_container text-break flex-shrink-0">
+                                    <div class="contact_content_container  flex-shrink-0">
                                         <p>Email</p>
-                                        <p>mdabusabbir356155@gmail.com</p>
+                                        <p class="text-break">mdabusabbir356155@gmail.com</p>
                                     </div>
                                 </a>
 
@@ -484,29 +485,42 @@
                                         </address>
                                     </div>
                                 </div>
-                                 <p 
-                                 style="font-size: 35px;"
-                                 class="banner_social text-white">Contact Me Via <i style="width: 20px; margin-top: 20px;"
-                                    class="fa-solid fa-arrow-right"></i>
-                                <a href="https://www.facebook.com/kxsabbir371/" target="_blank"
-                                    rel="noopener noreferrer">
-                                    <i class="fa-brands fa-facebook-f white_text"></i>
-                                </a>
-                                <a href="https://www.linkedin.com/in/sabbir-ahmad-a2831616b/" target="_blank"
-                                    rel="noopener noreferrer">
-                                    <i class="fa-brands fa-square-linkedin white_text"></i>
-                                </a>
-                                <a href="https://github.com/MDAbuSabbir" target="_blank" rel="noopener noreferrer">
-                                    <i class="fa-brands fa-github white_text" style="font-size: 30px;"></i>
-                                </a>
+                                <p style="font-size: 35px;" class="banner_social text-white">Contact Me Via <i
+                                        style="width: 20px; margin-top: 20px;" class="fa-solid fa-arrow-right"></i>
+                                    <a href="https://www.facebook.com/kxsabbir371/" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="fa-brands fa-facebook-f white_text"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/sabbir-ahmad-a2831616b/" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="fa-brands fa-square-linkedin white_text"></i>
+                                    </a>
+                                    <a href="https://github.com/MDAbuSabbir" target="_blank" rel="noopener noreferrer">
+                                        <i class="fa-brands fa-github white_text" style="font-size: 30px;"></i>
+                                    </a>
 
-                            </p>
+                                </p>
                             </div>
                         </div>
 
                         <div class="col-12 col-lg-5">
                             <form action="">
-                                
+                                <legend> Send me a Message</legend>
+                                <label for="username">Your Name:</label><br>
+                                <input class="form_input" type="text" id="username" name="username" required
+                                    placeholder="Type Here your Full Name"><br><br>
+                                <label for="email">Email:</label><br>
+                                <input class="form_input" type="email" id="email" name="email" required
+                                    placeholder="Enter Your Email"><br><br>
+                                <label for="subject">Subject:</label><br>
+                                <input class="form_input" type="text" id="subject" name="subject" required
+                                    placeholder="What's this about"><br><br>
+                                <label for="client_msg">Subject:</label><br>
+                                <textarea class="form_input" name="client_msg" id="client_msg" rows="4" cols="50"
+                                    required placeholder="Tell me in Details"></textarea>
+
+                                <input id="submit_form_button" class="btn text-white fw-bold  mt-2" type="submit"
+                                    value="Send Message">
                             </form>
                         </div>
                     </div>
@@ -519,6 +533,69 @@
     <!-- Footer Section -->
     <footer>
 
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-3 col-md-6" style="margin-bottom: 25px;">
+                    <h6>
+                        <img width="30px" src="Images/logo_white.png" alt="">
+                        Kx
+                    </h6>
+                    <p>
+                        Building websites and Automate whole workflow for your
+                        Dream Startup
+                    </p>
+                    <p>
+                        &copy;2026 MD Abu Sabbir. All right reserved.
+                    </p>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6 d-flex  flex-column justify-content-center align-items-start ps-0">
+
+                    <ul class="list-group list-group-flush footer_lists">
+                        <li class="list-group-item fw-bold border-0"> <a style="font-size: 25px; margin-top: -20px;"
+                                href="">Navigation</a> </li>
+                        <li class="list-group-item border-0">
+                            <a href="#">Home</a>
+                        </li>
+                        <li class="list-group-item border-0">
+                            <a href="#about_me">About</a>
+                        </li>
+                        <li class="list-group-item border-0">
+                            <a href="#skl_container">Skills</a>
+                        </li>
+                        <li class="list-group-item border-0" style="margin-bottom: 25px;">
+                            <a href="#education_title">Education</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6 ">
+                    <div class="get_contact">
+                        <h6>Get in Touch</h6>
+                        <p>mdabusabbir356155@gmal.com</p>
+                        <p>1905190968</p>
+                        <address>
+                            GP Ta-4, Middle Badda,Dhaka-1212
+                        </address>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6 ">
+                    <div class="get_contact">
+                        <h6>Find me Online</h6>
+                        <p>Let's Connect</p>
+                        <a href="https://www.facebook.com/kxsabbir371/" target="_blank" rel="noopener noreferrer" >
+                            <i class="fa-brands fa-facebook-f white_text"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sabbir-ahmad-a2831616b/" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fa-brands fa-square-linkedin white_text"></i>
+                        </a>
+                        <a href="https://github.com/MDAbuSabbir" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github white_text"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
     </footer>
 
 
