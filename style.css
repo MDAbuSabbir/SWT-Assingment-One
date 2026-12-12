@@ -31,12 +31,21 @@ header{
 }
 
 .banner_social{
+    font-size: 35px;
+    font-weight: bold;
     margin-top: 25px;
 }
 
 .banner_social a{
     color: black;
+    font-size: 30px;
+    /* font-size: 18px; */
     margin: 0 5px;
+    text-decoration: none;
+}
+.banner_social i{
+    font-size: 25px;
+    
 }
 
 /* About ME Section Desing */
@@ -72,6 +81,35 @@ padding: 5vh 0;
     margin-bottom: 1vh;
 }
 
-#skl_edu_container{
+#skl_container{
     margin-bottom: 5vh;
+}
+
+/* Contact Section Desing */
+
+#Contact_section {
+  background-image: linear-gradient(to bottom right, rgba(0, 81, 255, 0.733), rgba(0, 47, 255, 0.562));
+  padding: 10vh 0;
+}
+
+.bold_blue{
+    color: rgba(6, 22, 245, 0.877);
+}
+
+.contact_infos{
+    text-decoration: none;
+}
+
+.contact_content_container{
+    margin-top: 10px;
+    
+}
+
+.contact_icon_container{
+
+    margin-right: 4%;
+    font-size: 28px;
+    background-color: rgba(39, 28, 202, 0.568);
+    padding: 10px;
+    border-radius: 20%;
 }
