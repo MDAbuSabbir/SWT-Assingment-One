@@ -4,15 +4,20 @@ header{
     background-position: center;
     background-repeat: no-repeat;
     color: white;
+    padding: 2vh 0; 
+}
 
+.navbar-toggler-icon,.navbar-toggler{
+    filter: brightness(0) invert(1);
 }
 
 .white_text{
     color: white;
 }
 
+
 .banner_left{
-    margin-top: 25px;
+    margin-top: 10vh;
 }
 
 #banner_image{
@@ -54,4 +59,19 @@ header{
     --bs-accordion-color: #e2e8f0;
     --bs-accordion-active-color: #00d4ff;
     
+}
+
+/* skill_and_education Section Desing */
+#skill_and_education{background-image: linear-gradient(rgba(22, 22, 199, 0.638),rgba(47, 4, 121, 0.705));
+color: white;
+padding: 5vh 0;
+}
+.education_title{
+    margin: 0 0;
+    padding: 0 0;
+    margin-bottom: 1vh;
+}
+
+#skl_edu_container{
+    margin-bottom: 5vh;
 }
